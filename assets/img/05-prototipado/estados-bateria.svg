@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" width="1600" height="520" font-family="Helvetica, Arial, sans-serif">
+  <title>Máquina de estados de la batería en el firmware</title>
+  <style>
+    .t1{font-size:26px;font-weight:700;fill:#1a1a1a}
+    .t2{font-size:15px;fill:#555}
+    .st{font-size:20px;font-weight:700}
+    .tx{font-size:12.5px;fill:#333}
+    .sm{font-size:11.5px;fill:#555}
+    .ar{stroke:#333;stroke-width:2.5;fill:none}
+  </style>
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="520" fill="#ffffff"/>
+
+  <text x="40" y="48" class="t1">Máquina de estados de la batería (firmware)</text>
+  <text x="40" y="74" class="t2">Si el voltaje baja, el sistema se apaga; si el promedio sin carga se recupera, reintenta solo, sin reinicio manual</text>
+
+  <!-- Estados -->
+  <rect x="60" y="170" width="260" height="110" rx="14" fill="#E3F2FD" stroke="#1565C0" stroke-width="2.5"/>
+  <text x="190" y="218" class="st" fill="#1565C0" text-anchor="middle">Activo</text>
+  <text x="190" y="246" class="tx" text-anchor="middle">operación normal</text>
+
+  <rect x="460" y="170" width="260" height="110" rx="14" fill="#FFF8E1" stroke="#E07B00" stroke-width="2.5"/>
+  <text x="590" y="218" class="st" fill="#E07B00" text-anchor="middle">Enfriamiento</text>
+  <text x="590" y="246" class="tx" text-anchor="middle">transición de apagado</text>
+
+  <rect x="860" y="170" width="260" height="110" rx="14" fill="#ECEFF1" stroke="#546E7A" stroke-width="2.5"/>
+  <text x="990" y="218" class="st" fill="#546E7A" text-anchor="middle">Reposo</text>
+  <text x="990" y="246" class="tx" text-anchor="middle">sin carga</text>
+
+  <rect x="1260" y="170" width="260" height="110" rx="14" fill="#FFEBEE" stroke="#C62828" stroke-width="2.5"/>
+  <text x="1390" y="218" class="st" fill="#C62828" text-anchor="middle">Bloqueado</text>
+  <text x="1390" y="246" class="tx" text-anchor="middle">apagado por batería baja</text>
+
+  <!-- Transiciones -->
+  <path d="M320 225 H456" class="ar" marker-end="url(#m)"/>
+  <text x="388" y="212" class="tx" text-anchor="middle">baja el voltaje</text>
+  <path d="M720 225 H856" class="ar" marker-end="url(#m)"/>
+  <path d="M1120 225 H1256" class="ar" marker-end="url(#m)"/>
+
+  <!-- Reintento automático -->
+  <path d="M1390 280 V360 H190 V284" class="ar" style="stroke:#2E7D32" marker-end="url(#m)"/>
+  <text x="790" y="384" class="tx" fill="#2E7D32" font-weight="700" text-anchor="middle">el promedio de voltaje sin carga se recupera → reintento automático, sin reinicio manual</text>
+
+  <!-- Nota -->
+  <rect x="40" y="420" width="1520" height="70" rx="6" fill="#FAFAFA" stroke="#BDBDBD"/>
+  <text x="56" y="448" class="sm">Sin umbrales numéricos: el firmware no está en este repositorio. El orden de los estados y las dos reglas (apagado por voltaje bajo y reintento automático) vienen</text>
+  <text x="56" y="466" class="sm">de la documentación del equipo; la descripción breve bajo cada estado es una interpretación de su nombre (hipótesis) y las condiciones exactas de cada transición están en el firmware.</text>
+</svg>

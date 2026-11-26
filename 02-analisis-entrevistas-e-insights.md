@@ -188,3 +188,6 @@ Una capa deportiva con zonas de ventilación que se abren conforme aumenta la te
 | «La ropa que me funciona al principio… no me funciona después»; «necesito muchas capas» | Se visten para un solo momento de la sesión | Adaptarse a la sesión sin cambiar prendas | Calentamiento y enfriamiento automáticos según la temperatura |
 | «No doy mi 100%»; «el frío reduce el tiempo o cambia la ruta» | Recortan el entrenamiento en lugar de abandonarlo | Mantener intensidad sin ajustar el entrenamiento | Regulación térmica activa durante la actividad |
 | «No quiero tecnología que pese»; «que llame la atención» | Todo lo añadido se juzga por su costo | Regular sin sumar carga ni visibilidad | Batería dividida, electrónica desmontable, diseño convencional |
+
+{: .note }
+**Evolución posterior:** La solución inicial planteaba control automático por sensor y un desarrollo que empezaba por el calentamiento. En el prototipo final el control es **manual con límites automáticos de seguridad** y la prioridad es **enfriar**. Ver [05 · Problemas y soluciones]({{ '/05-problemas-y-soluciones/' | relative_url }}).

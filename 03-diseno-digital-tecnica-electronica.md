@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Diseño Digital — Técnica y electrónica
+title: "03 Diseño v1 — Técnica y electrónica"
 nav_order: 5
 ---
 
@@ -9,6 +9,9 @@ nav_order: 5
 
 Sistema eléctrico del chaleco térmico: potencia, lógica y actuadores
 {: .fs-6 .fw-300 }
+
+{: .note }
+Esta página documenta el **diseño v1 (octubre 2026)**. La versión final cambió el driver (L298N → MX1508), quitó los termostatos y el fusible, y reasignó pines. Para el diseño final ve a [04 · Prototipado e integración]({{ '/04-prototipado-e-integracion/' | relative_url }}); para saber por qué cambió cada cosa, ve a [05 · Problemas y soluciones]({{ '/05-problemas-y-soluciones/' | relative_url }}).
 
 **Equipo:** JPM · JPB | Diseño de Moda · Ingeniería Mecatrónica
 **Alcance:** sistema final propuesto. Lo validado en banco y lo pendiente se marcan por separado (sección 9).

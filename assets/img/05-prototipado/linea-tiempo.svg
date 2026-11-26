@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" width="1600" height="500" font-family="Helvetica, Arial, sans-serif">
+  <title>Línea de tiempo del proyecto, septiembre a noviembre de 2026</title>
+  <style>
+    .t1{font-size:26px;font-weight:700;fill:#1a1a1a}
+    .t2{font-size:15px;fill:#555}
+    .hd{font-size:15px;font-weight:700;letter-spacing:.06em}
+    .bt{font-size:15px;font-weight:700;fill:#1a1a1a}
+    .tx{font-size:12.5px;fill:#333}
+    .sm{font-size:11.5px;fill:#555}
+    .box{fill:#fff;stroke:#333;stroke-width:1.5}
+  </style>
+
+  <rect width="1600" height="500" fill="#ffffff"/>
+  <text x="40" y="48" class="t1">Línea de tiempo — septiembre a noviembre 2026</text>
+  <text x="40" y="74" class="t2">De la investigación al diseño v1 y a la integración final v3</text>
+  <path d="M43 150 H1557" stroke="#333" stroke-width="3"/>
+  <circle cx="143.0" cy="150" r="11" fill="#546E7A" stroke="#fff" stroke-width="3"/>
+  <text x="143.0" y="154.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+  <text x="143.0" y="126" class="bt" text-anchor="middle" fill="#546E7A">Sep 2026</text>
+  <path d="M143.0 161 V190" stroke="#546E7A" stroke-width="2"/>
+  <rect x="43" y="190" width="200" height="150" rx="6" class="box"/>
+  <rect x="43" y="190" width="200" height="6" rx="2" fill="#546E7A"/>
+  <text x="55" y="220" class="tx">Entrevistas, insights</text>
+  <text x="55" y="239" class="tx">y especificación</text>
+  <text x="55" y="258" class="tx">del chaleco</text>
+  <circle cx="362.0" cy="150" r="11" fill="#546E7A" stroke="#fff" stroke-width="3"/>
+  <text x="362.0" y="154.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+  <text x="362.0" y="126" class="bt" text-anchor="middle" fill="#546E7A">Sep–Oct</text>
+  <path d="M362.0 161 V190" stroke="#546E7A" stroke-width="2"/>
+  <rect x="262" y="190" width="200" height="150" rx="6" class="box"/>
+  <rect x="262" y="190" width="200" height="6" rx="2" fill="#546E7A"/>
+  <text x="274" y="220" class="tx">BOM en tres etapas:</text>
+  <text x="274" y="239" class="tx">Banco / Ambas / Wearable</text>
+  <text x="274" y="258" class="tx">Compra de la etapa</text>
+  <text x="274" y="277" class="tx">de banco en</text>
+  <text x="274" y="296" class="tx">UNIT Electronics</text>
+  <circle cx="581.0" cy="150" r="11" fill="#8E24AA" stroke="#fff" stroke-width="3"/>
+  <text x="581.0" y="154.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+  <text x="581.0" y="126" class="bt" text-anchor="middle" fill="#8E24AA">Oct</text>
+  <path d="M581.0 161 V190" stroke="#8E24AA" stroke-width="2"/>
+  <rect x="481" y="190" width="200" height="150" rx="6" class="box"/>
+  <rect x="481" y="190" width="200" height="6" rx="2" fill="#8E24AA"/>
+  <text x="493" y="220" class="tx">Prueba de banco:</text>
+  <text x="493" y="239" class="tx">1 Peltier + ESP32-C3</text>
+  <text x="493" y="258" class="tx">SuperMini + L298N +</text>
+  <text x="493" y="277" class="tx">fuente de laboratorio</text>
+  <text x="493" y="296" class="tx">~1.8 A con la fuente</text>
+  <text x="493" y="315" class="tx">a 7.4 V</text>
+  <circle cx="800.0" cy="150" r="11" fill="#1565C0" stroke="#fff" stroke-width="3"/>
+  <text x="800.0" y="154.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+  <text x="800.0" y="126" class="bt" text-anchor="middle" fill="#1565C0">20 Oct</text>
+  <path d="M800.0 161 V190" stroke="#1565C0" stroke-width="2"/>
+  <rect x="700" y="190" width="200" height="150" rx="6" class="box"/>
+  <rect x="700" y="190" width="200" height="6" rx="2" fill="#1565C0"/>
+  <text x="712" y="220" class="tx">Diseño v1 publicado</text>
+  <text x="712" y="239" class="tx">(página 03)</text>
+  <circle cx="1019.0" cy="150" r="11" fill="#8E24AA" stroke="#fff" stroke-width="3"/>
+  <text x="1019.0" y="154.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+  <text x="1019.0" y="126" class="bt" text-anchor="middle" fill="#8E24AA">Oct–Nov</text>
+  <path d="M1019.0 161 V190" stroke="#8E24AA" stroke-width="2"/>
+  <rect x="919" y="190" width="200" height="150" rx="6" class="box"/>
+  <rect x="919" y="190" width="200" height="6" rx="2" fill="#8E24AA"/>
+  <text x="931" y="220" class="tx">Prueba de concepto:</text>
+  <text x="931" y="239" class="tx">un módulo con</text>
+  <text x="931" y="258" class="tx">MX1508 y batería</text>
+  <circle cx="1238.0" cy="150" r="11" fill="#1565C0" stroke="#fff" stroke-width="3"/>
+  <text x="1238.0" y="154.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+  <text x="1238.0" y="126" class="bt" text-anchor="middle" fill="#1565C0">Nov</text>
+  <path d="M1238.0 161 V190" stroke="#1565C0" stroke-width="2"/>
+  <rect x="1138" y="190" width="200" height="150" rx="6" class="box"/>
+  <rect x="1138" y="190" width="200" height="6" rx="2" fill="#1565C0"/>
+  <text x="1150" y="220" class="tx">Integración final v3:</text>
+  <text x="1150" y="239" class="tx">MX1508, sin termostatos</text>
+  <text x="1150" y="258" class="tx">ni fusible, PCB del pod</text>
+  <text x="1150" y="277" class="tx">y carcasa impresa</text>
+  <text x="1150" y="296" class="tx">en 3D</text>
+  <circle cx="1457.0" cy="150" r="11" fill="#1565C0" stroke="#fff" stroke-width="3"/>
+  <text x="1457.0" y="154.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+  <text x="1457.0" y="126" class="bt" text-anchor="middle" fill="#1565C0">Nov</text>
+  <path d="M1457.0 161 V190" stroke="#1565C0" stroke-width="2"/>
+  <rect x="1357" y="190" width="200" height="150" rx="6" class="box"/>
+  <rect x="1357" y="190" width="200" height="6" rx="2" fill="#1565C0"/>
+  <text x="1369" y="220" class="tx">Llegan las PCB v3</text>
+  <text x="1369" y="239" class="tx">fabricadas por JLCPCB</text>
+  <rect x="40" y="400" width="1520" height="60" rx="6" fill="#FAFAFA" stroke="#BDBDBD"/>
+  <text x="56" y="435" class="bt">Leyenda</text>
+  <circle cx="180" cy="430" r="9" fill="#546E7A"/><text x="198" y="435" class="tx">Investigación y compras</text>
+  <circle cx="480" cy="430" r="9" fill="#8E24AA"/><text x="498" y="435" class="tx">Pruebas en banco</text>
+  <circle cx="780" cy="430" r="9" fill="#1565C0"/><text x="798" y="435" class="tx">Diseño, integración y fabricación</text>
+  <text x="1100" y="435" class="sm">La corriente del hito 3 es la de la fuente; el L298N</text>
+  <text x="1100" y="451" class="sm">deja menos de 7.4 V en la Peltier (ver página 05).</text>
+</svg>

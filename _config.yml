@@ -21,6 +21,15 @@ just_the_docs:
     - "assets/css/custom.css"
   footer_content: ""
 
+# Callouts (uso: {: .note } o {: .warning } antes de un párrafo)
+callouts:
+  note:
+    title: Nota
+    color: blue
+  warning:
+    title: Advertencia
+    color: red
+
 search_enabled: true
 search:
   # Cambia el numero dependiendo el numero de subniveles de páginas, poner 1 por default

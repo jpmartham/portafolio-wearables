@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" font-family="Helvetica, Arial, sans-serif">
+  <title>Arquitectura final v3 del chaleco térmico: paquete de batería, pod de control y módulos térmicos</title>
+  <style>
+    .t1{font-size:26px;font-weight:700;fill:#1a1a1a}
+    .t2{font-size:15px;fill:#555}
+    .hd{font-size:15px;font-weight:700;letter-spacing:.06em}
+    .bt{font-size:15px;font-weight:700;fill:#1a1a1a}
+    .tx{font-size:12.5px;fill:#333}
+    .sm{font-size:11.5px;fill:#555}
+    .pin{font-size:12px;fill:#1a1a1a}
+    .box{fill:#fff;stroke:#333;stroke-width:1.5}
+    .pwr{stroke:#C62828;stroke-width:5;fill:none}
+    .v5{stroke:#E07B00;stroke-width:3;fill:none}
+    .ctl{stroke:#1565C0;stroke-width:2;fill:none}
+    .tec{stroke:#8E24AA;stroke-width:4;fill:none}
+    .fan{stroke:#546E7A;stroke-width:3;fill:none}
+    .har{stroke:#37474F;stroke-width:9;fill:none;stroke-linecap:round}
+    .conn{fill:#37474F}
+  </style>
+  <rect width="1600" height="1000" fill="#ffffff"/>
+
+  <!-- Título -->
+  <text x="40" y="48" class="t1">Arquitectura final v3 — chaleco térmico</text>
+  <text x="40" y="74" class="t2">Paquete de batería en la espalda baja + pod de control en la espalda media + dos módulos térmicos en la nuca</text>
+
+  <!-- Encabezados de columna -->
+  <rect x="40" y="100" width="290" height="30" rx="4" fill="#C62828"/>
+  <text x="54" y="121" class="hd" fill="#fff">1 · PAQUETE DE BATERÍA</text>
+  <rect x="370" y="100" width="770" height="30" rx="4" fill="#1565C0"/>
+  <text x="384" y="121" class="hd" fill="#fff">2 · POD DE CONTROL (espalda media)</text>
+  <rect x="1180" y="100" width="380" height="30" rx="4" fill="#8E24AA"/>
+  <text x="1194" y="121" class="hd" fill="#fff">3 · MÓDULOS TÉRMICOS (nuca)</text>
+
+  <!-- ===================== 1 · BATERÍA ===================== -->
+  <rect x="60" y="160" width="250" height="100" rx="6" class="box"/>
+  <rect x="80" y="182" width="44" height="66" rx="5" fill="#ECEFF1" stroke="#333"/>
+  <rect x="94" y="176" width="16" height="6" fill="#333"/>
+  <rect x="132" y="182" width="44" height="66" rx="5" fill="#ECEFF1" stroke="#333"/>
+  <rect x="146" y="176" width="16" height="6" fill="#333"/>
+  <text x="186" y="196" class="bt">Batería 2S</text>
+  <text x="186" y="215" class="tx">2× 18650</text>
+  <text x="186" y="232" class="tx">7.4 V nom.</text>
+  <text x="186" y="249" class="sm">6.0–8.4 V</text>
+
+  <rect x="60" y="300" width="250" height="62" rx="6" class="box"/>
+  <text x="76" y="326" class="bt">BMS 2S 10 A</text>
+  <text x="76" y="346" class="sm">salida P+ / P−</text>
+
+  <rect x="140" y="400" width="170" height="74" rx="6" class="box"/>
+  <text x="152" y="424" class="bt">Cargador USB-C 2S</text>
+  <text x="152" y="443" class="tx">DDTCCRUB</text>
+  <text x="152" y="462" class="sm">a P+/P−, no a las celdas</text>
+
+  <rect x="60" y="512" width="250" height="48" rx="6" class="box"/>
+  <text x="76" y="542" class="bt">Interruptor (en el cable)</text>
+
+  <rect x="60" y="598" width="250" height="48" rx="6" class="box"/>
+  <text x="76" y="628" class="bt">XT30 (en el cable)</text>
+
+  <path d="M185 260 V300" class="pwr"/>
+  <text x="194" y="285" class="sm">B+ · BM · B−</text>
+  <path d="M100 362 V512 M100 560 V598" class="pwr"/>
+  <path d="M140 437 H100" class="pwr"/>
+  <circle cx="100" cy="437" r="6" fill="#C62828"/>
+  <!-- VBAT hacia el pod -->
+  <path d="M310 622 H345 V235 H400" class="pwr"/>
+
+  <!-- Leyenda -->
+  <rect x="60" y="690" width="270" height="270" rx="6" fill="#FAFAFA" stroke="#BDBDBD"/>
+  <text x="76" y="716" class="bt">Leyenda</text>
+  <path d="M76 740 H120" class="pwr"/><text x="130" y="744" class="tx">VBAT 6.0–8.4 V</text>
+  <path d="M76 766 H120" class="v5"/><text x="130" y="770" class="tx">5 V (MP1584)</text>
+  <path d="M76 792 H120" class="ctl"/><text x="130" y="796" class="tx">señal lógica 3.3 V</text>
+  <path d="M76 818 H120" class="tec"/><text x="130" y="822" class="tx">salida Peltier (MX1508)</text>
+  <path d="M76 844 H120" class="fan"/><text x="130" y="848" class="tx">retorno ventilador (MOSFET)</text>
+  <path d="M80 870 H116" class="har"/><text x="130" y="874" class="tx">arnés desmontable</text>
+  <text x="76" y="904" class="sm">GND no se dibuja.</text>
+  <text x="76" y="922" class="sm">Gris punteado = concepto,</text>
+  <text x="76" y="938" class="sm">fuera de esta versión.</text>
+
+  <!-- ===================== 2 · POD ===================== -->
+  <rect x="370" y="150" width="770" height="810" rx="10" fill="#F5F8FC" stroke="#1565C0" stroke-width="2" stroke-dasharray="10 6"/>
+
+  <!-- Bus VBAT -->
+  <rect x="400" y="170" width="300" height="130" rx="6" class="box" stroke="#C62828"/>
+  <text x="414" y="194" class="bt" fill="#C62828">Bus VBAT · 6.0–8.4 V</text>
+  <text x="414" y="218" class="tx">→ MX1508 A y B (potencia)</text>
+  <text x="414" y="240" class="tx">→ MP1584 (IN)</text>
+  <text x="414" y="262" class="tx">→ divisor 100k / 33k → GPIO0</text>
+  <text x="414" y="286" class="sm">sin protección de polaridad (XT30 polarizado)</text>
+
+  <!-- MP1584 -->
+  <rect x="740" y="195" width="120" height="80" rx="6" class="box"/>
+  <text x="754" y="223" class="bt">MP1584</text>
+  <text x="754" y="243" class="tx">buck</text>
+  <text x="754" y="261" class="tx">→ 5.00 V</text>
+  <path d="M700 235 H740" class="pwr"/>
+  <path d="M860 235 H900" class="v5"/>
+
+  <!-- Bus 5 V -->
+  <rect x="900" y="170" width="220" height="130" rx="6" class="box" stroke="#E07B00"/>
+  <text x="914" y="194" class="bt" fill="#E07B00">Bus 5 V</text>
+  <text x="914" y="218" class="tx">→ ventiladores A y B (+)</text>
+  <text x="914" y="240" class="tx">→ ESP32 5V vía 1N5819</text>
+  <text x="914" y="264" class="sm">el diodo evita que el pod</text>
+  <text x="914" y="280" class="sm">alimente la laptop por USB</text>
+
+  <!-- ESP32 -->
+  <rect x="400" y="340" width="350" height="440" rx="8" fill="#E3F2FD" stroke="#1565C0" stroke-width="2"/>
+  <text x="416" y="368" class="bt">ESP32-C3 SuperMini</text>
+  <text x="416" y="388" class="sm">soldado por la cara inferior (ver página 05)</text>
+  <!-- salidas (lado derecho) -->
+  <g class="pin" text-anchor="end">
+    <text x="738" y="430">PWM / dirección → MX1508 A</text>
+    <text x="738" y="490">gate → Q1</text>
+    <text x="738" y="590">PWM / dirección → MX1508 B</text>
+    <text x="738" y="650">gate → Q2</text>
+  </g>
+  <!-- entradas y bus (lado izquierdo) -->
+  <text x="416" y="430" class="pin">5V ← 1N5819</text>
+  <text x="416" y="452" class="pin">GPIO0 ← VBAT (100k / 33k)</text>
+  <text x="416" y="474" class="pin">GPIO2 · 1-Wire (DQ)</text>
+  <text x="416" y="490" class="sm">  4× DS18B20 en un bus</text>
+  <text x="416" y="512" class="pin">3V3 → sensores</text>
+  <text x="416" y="534" class="pin" fill="#757575">GPIO10 · HEAT</text>
+  <text x="416" y="550" class="sm" fill="#757575">  reservada, sin carga</text>
+  <rect x="412" y="660" width="210" height="104" rx="5" fill="#fff" stroke="#90CAF9"/>
+  <text x="422" y="680" class="tx" font-weight="700">Control</text>
+  <text x="422" y="698" class="sm">WiFi AP propio → 192.168.4.1</text>
+  <text x="422" y="714" class="sm">modo · setpoint · potencia máx.</text>
+  <text x="422" y="730" class="sm">comandos por monitor serie</text>
+  <text x="422" y="746" class="sm">SCAN: asigna placa / disipador</text>
+
+  <!-- Líneas de control ESP → drivers -->
+  <path d="M750 426 H790" class="ctl"/>
+  <path d="M750 486 H790" class="ctl"/>
+  <path d="M750 586 H790" class="ctl"/>
+  <path d="M750 646 H790" class="ctl"/>
+
+  <!-- MX1508 A -->
+  <rect x="790" y="395" width="240" height="66" rx="6" class="box"/>
+  <text x="802" y="417" class="bt">MX1508 · módulo A</text>
+  <text x="802" y="435" class="sm">dos canales en paralelo desde la placa</text>
+  <text x="802" y="451" class="sm">potencia ← VBAT</text>
+  <!-- Q1 -->
+  <rect x="790" y="472" width="240" height="30" rx="5" class="box"/>
+  <text x="802" y="492" class="tx">Q1 IRLZ44N · ventilador A</text>
+
+  <!-- MX1508 B -->
+  <rect x="790" y="555" width="240" height="66" rx="6" class="box"/>
+  <text x="802" y="577" class="bt">MX1508 · módulo B</text>
+  <text x="802" y="595" class="sm">dos canales en paralelo desde la placa</text>
+  <text x="802" y="611" class="sm">potencia ← VBAT</text>
+  <!-- Q2 -->
+  <rect x="790" y="632" width="240" height="30" rx="5" class="box"/>
+  <text x="802" y="652" class="tx">Q2 IRLZ44N · ventilador B</text>
+  <text x="790" y="684" class="sm">Q1–Q2: low-side, flyback 1N5819</text>
+  <text x="790" y="700" class="sm">en cada ventilador</text>
+
+  <!-- Salidas → conectores -->
+  <path d="M1030 428 H1090" class="tec"/>
+  <path d="M1030 487 H1090" class="fan"/>
+  <path d="M1030 588 H1090" class="tec"/>
+  <path d="M1030 647 H1090" class="fan"/>
+
+  <!-- Conectores del pod -->
+  <rect x="1090" y="405" width="34" height="46" rx="4" class="conn"/>
+  <text x="1107" y="432" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">XT30</text>
+  <rect x="1090" y="462" width="34" height="50" rx="4" class="conn"/>
+  <text x="1107" y="491" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">XH5</text>
+  <rect x="1090" y="565" width="34" height="46" rx="4" class="conn"/>
+  <text x="1107" y="592" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">XT30</text>
+  <rect x="1090" y="622" width="34" height="50" rx="4" class="conn"/>
+  <text x="1107" y="651" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">XH5</text>
+
+  <!-- Ficha de la PCB -->
+  <rect x="790" y="740" width="330" height="200" rx="6" fill="#fff" stroke="#90CAF9"/>
+  <text x="804" y="764" class="tx" font-weight="700">PCB del pod</text>
+  <text x="804" y="786" class="sm">92 × 62 mm · 2 capas</text>
+  <text x="804" y="804" class="sm">todos los componentes THT</text>
+  <text x="804" y="822" class="sm">plano de tierra en ambas caras</text>
+  <text x="804" y="846" class="tx" font-weight="700">Revisión de reglas (DRC)</text>
+  <text x="804" y="866" class="sm">0 pistas sin conectar · 0 cortos</text>
+  <text x="804" y="884" class="sm">0 errores de holgura</text>
+  <text x="804" y="910" class="sm">fabricada por JLCPCB</text>
+  <text x="804" y="926" class="sm">carcasa PLA 146 × 80 × 30 mm</text>
+
+  <!-- ===================== 3 · MÓDULOS ===================== -->
+  <!-- Arnés -->
+  <path d="M1124 428 H1180" class="har"/>
+  <path d="M1124 487 H1180" class="har"/>
+  <path d="M1124 588 H1180" class="har"/>
+  <path d="M1124 647 H1180" class="har"/>
+
+  <!-- Módulo A -->
+  <rect x="1180" y="360" width="380" height="200" rx="8" fill="#F3E5F5" stroke="#8E24AA" stroke-width="2"/>
+  <text x="1196" y="386" class="bt">Módulo A · nuca izquierda</text>
+  <text x="1196" y="410" class="tx">Peltier 40 × 40 mm sobre placa de aluminio</text>
+  <text x="1196" y="428" class="sm">  la placa es la que toca la piel</text>
+  <text x="1196" y="450" class="tx">Disipador + ventilador 5 V 40 mm</text>
+  <text x="1196" y="472" class="tx">2× DS18B20: placa y disipador</text>
+  <text x="1196" y="496" class="pin">XT30 · TEC+ · TEC−</text>
+  <text x="1196" y="516" class="pin">XH 5 hilos · 5V · FAN− · 3V3 · DQ · GND</text>
+  <text x="1196" y="540" class="sm">sin PCB</text>
+
+  <!-- Módulo B -->
+  <rect x="1180" y="580" width="380" height="200" rx="8" fill="#F3E5F5" stroke="#8E24AA" stroke-width="2"/>
+  <text x="1196" y="606" class="bt">Módulo B · nuca derecha</text>
+  <text x="1196" y="630" class="tx">Peltier 40 × 40 mm sobre placa de aluminio</text>
+  <text x="1196" y="648" class="sm">  la placa es la que toca la piel</text>
+  <text x="1196" y="670" class="tx">Disipador + ventilador 5 V 40 mm</text>
+  <text x="1196" y="692" class="tx">2× DS18B20: placa y disipador</text>
+  <text x="1196" y="716" class="pin">XT30 · TEC+ · TEC−</text>
+  <text x="1196" y="736" class="pin">XH 5 hilos · 5V · FAN− · 3V3 · DQ · GND</text>
+  <text x="1196" y="760" class="sm">sin PCB</text>
+
+  <!-- Concepto -->
+  <rect x="1180" y="820" width="380" height="120" rx="8" fill="#FAFAFA" stroke="#9E9E9E" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="1196" y="846" class="bt" fill="#757575">Concepto, fuera de esta versión</text>
+  <text x="1196" y="872" class="tx" fill="#757575">Módulo del pecho (solo calor)</text>
+  <text x="1196" y="894" class="tx" fill="#757575">Interfaz física (botón y LED)</text>
+  <text x="1196" y="920" class="sm">sin PCB</text>
+</svg>
